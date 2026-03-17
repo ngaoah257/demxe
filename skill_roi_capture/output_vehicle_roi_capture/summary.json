@@ -1,0 +1,2227 @@
+{
+  "mode": "roi_vehicle_best_capture_grouped",
+  "video": "D:\\laptrnh_tool\\nhandienxe\\Video xe chạy trên đường cao tốc VID_20230506_163125.mp4.mp4",
+  "roi_polygon": [
+    [
+      552,
+      158
+    ],
+    [
+      875,
+      146
+    ],
+    [
+      1171,
+      460
+    ],
+    [
+      328,
+      529
+    ],
+    [
+      553,
+      160
+    ]
+  ],
+  "output_dir": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture",
+  "saved_vehicle_count": 89,
+  "saved_by_detected_class": {
+    "bicycle": 0,
+    "motorbike": 0,
+    "car": 23,
+    "bus": 24,
+    "truck": 42
+  },
+  "selection_strategy": {
+    "anchor_point": "bottom_center_of_bbox",
+    "group_nearby_tracks": true,
+    "one_image_per_group": true,
+    "best_frame_metric": "0.7 * sharpness + 0.3 * bbox_area with edge penalty",
+    "missing_tolerance_frames": 20
+  },
+  "saved_records": [
+    {
+      "group_id": 1,
+      "track_ids": [
+        1
+      ],
+      "class_name": "truck",
+      "frame_index": 1,
+      "timestamp_s": 0.033,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid1_frame1_time0.03s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid1_frame1_time0.03s_best_full.jpg",
+      "bbox_xyxy": [
+        555,
+        174,
+        648,
+        311
+      ],
+      "bottom_center_xy": [
+        601,
+        311
+      ],
+      "sharpness": 2657.335,
+      "bbox_area": 12741,
+      "quality_score": 5682.434
+    },
+    {
+      "group_id": 3,
+      "track_ids": [
+        1
+      ],
+      "class_name": "bus",
+      "frame_index": 27,
+      "timestamp_s": 0.903,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid3_frame27_time0.90s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid3_frame27_time0.90s_best_full.jpg",
+      "bbox_xyxy": [
+        601,
+        95,
+        658,
+        181
+      ],
+      "bottom_center_xy": [
+        629,
+        181
+      ],
+      "sharpness": 3163.251,
+      "bbox_area": 4902,
+      "quality_score": 3684.875
+    },
+    {
+      "group_id": 2,
+      "track_ids": [
+        2
+      ],
+      "class_name": "car",
+      "frame_index": 1,
+      "timestamp_s": 0.033,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid2_frame1_time0.03s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid2_frame1_time0.03s_best_full.jpg",
+      "bbox_xyxy": [
+        739,
+        230,
+        835,
+        313
+      ],
+      "bottom_center_xy": [
+        787,
+        313
+      ],
+      "sharpness": 2709.174,
+      "bbox_area": 7968,
+      "quality_score": 4286.822
+    },
+    {
+      "group_id": 5,
+      "track_ids": [
+        16,
+        18
+      ],
+      "class_name": "truck",
+      "frame_index": 32,
+      "timestamp_s": 1.07,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid5_frame32_time1.07s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid5_frame32_time1.07s_best_full.jpg",
+      "bbox_xyxy": [
+        509,
+        300,
+        645,
+        440
+      ],
+      "bottom_center_xy": [
+        577,
+        440
+      ],
+      "sharpness": 1557.303,
+      "bbox_area": 19040,
+      "quality_score": 6802.112
+    },
+    {
+      "group_id": 4,
+      "track_ids": [
+        16,
+        18
+      ],
+      "class_name": "car",
+      "frame_index": 31,
+      "timestamp_s": 1.036,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid4_frame31_time1.04s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid4_frame31_time1.04s_best_full.jpg",
+      "bbox_xyxy": [
+        501,
+        308,
+        647,
+        456
+      ],
+      "bottom_center_xy": [
+        574,
+        456
+      ],
+      "sharpness": 1245.202,
+      "bbox_area": 21608,
+      "quality_score": 7354.042
+    },
+    {
+      "group_id": 7,
+      "track_ids": [
+        27,
+        31
+      ],
+      "class_name": "truck",
+      "frame_index": 76,
+      "timestamp_s": 2.541,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid7_frame76_time2.54s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid7_frame76_time2.54s_best_full.jpg",
+      "bbox_xyxy": [
+        735,
+        249,
+        911,
+        438
+      ],
+      "bottom_center_xy": [
+        823,
+        438
+      ],
+      "sharpness": 1176.799,
+      "bbox_area": 33264,
+      "quality_score": 10802.959
+    },
+    {
+      "group_id": 10,
+      "track_ids": [
+        31
+      ],
+      "class_name": "car",
+      "frame_index": 115,
+      "timestamp_s": 3.844,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid10_frame115_time3.84s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid10_frame115_time3.84s_best_full.jpg",
+      "bbox_xyxy": [
+        712,
+        87,
+        768,
+        158
+      ],
+      "bottom_center_xy": [
+        740,
+        158
+      ],
+      "sharpness": 2189.24,
+      "bbox_area": 3976,
+      "quality_score": 2725.268
+    },
+    {
+      "group_id": 6,
+      "track_ids": [
+        27,
+        31
+      ],
+      "class_name": "bus",
+      "frame_index": 74,
+      "timestamp_s": 2.474,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid6_frame74_time2.47s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid6_frame74_time2.47s_best_full.jpg",
+      "bbox_xyxy": [
+        735,
+        268,
+        933,
+        475
+      ],
+      "bottom_center_xy": [
+        834,
+        475
+      ],
+      "sharpness": 1046.678,
+      "bbox_area": 40986,
+      "quality_score": 13028.475
+    },
+    {
+      "group_id": 9,
+      "track_ids": [
+        35,
+        40
+      ],
+      "class_name": "truck",
+      "frame_index": 108,
+      "timestamp_s": 3.61,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid9_frame108_time3.61s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid9_frame108_time3.61s_best_full.jpg",
+      "bbox_xyxy": [
+        537,
+        325,
+        675,
+        460
+      ],
+      "bottom_center_xy": [
+        606,
+        460
+      ],
+      "sharpness": 1200.469,
+      "bbox_area": 18630,
+      "quality_score": 6429.328
+    },
+    {
+      "group_id": 8,
+      "track_ids": [
+        35,
+        40
+      ],
+      "class_name": "car",
+      "frame_index": 106,
+      "timestamp_s": 3.543,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid8_frame106_time3.54s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid8_frame106_time3.54s_best_full.jpg",
+      "bbox_xyxy": [
+        544,
+        350,
+        658,
+        498
+      ],
+      "bottom_center_xy": [
+        601,
+        498
+      ],
+      "sharpness": 1842.12,
+      "bbox_area": 16872,
+      "quality_score": 6351.084
+    },
+    {
+      "group_id": 13,
+      "track_ids": [
+        55
+      ],
+      "class_name": "truck",
+      "frame_index": 163,
+      "timestamp_s": 5.449,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid13_frame163_time5.45s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid13_frame163_time5.45s_best_full.jpg",
+      "bbox_xyxy": [
+        540,
+        313,
+        665,
+        475
+      ],
+      "bottom_center_xy": [
+        602,
+        475
+      ],
+      "sharpness": 1540.981,
+      "bbox_area": 20250,
+      "quality_score": 7153.687
+    },
+    {
+      "group_id": 14,
+      "track_ids": [
+        66
+      ],
+      "class_name": "truck",
+      "frame_index": 176,
+      "timestamp_s": 5.884,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid14_frame176_time5.88s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid14_frame176_time5.88s_best_full.jpg",
+      "bbox_xyxy": [
+        581,
+        212,
+        671,
+        316
+      ],
+      "bottom_center_xy": [
+        626,
+        316
+      ],
+      "sharpness": 1787.905,
+      "bbox_area": 9360,
+      "quality_score": 4059.533
+    },
+    {
+      "group_id": 11,
+      "track_ids": [
+        45
+      ],
+      "class_name": "car",
+      "frame_index": 138,
+      "timestamp_s": 4.613,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid11_frame138_time4.61s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid11_frame138_time4.61s_best_full.jpg",
+      "bbox_xyxy": [
+        691,
+        325,
+        894,
+        473
+      ],
+      "bottom_center_xy": [
+        792,
+        473
+      ],
+      "sharpness": 1168.223,
+      "bbox_area": 30044,
+      "quality_score": 9830.956
+    },
+    {
+      "group_id": 16,
+      "track_ids": [
+        78,
+        83
+      ],
+      "class_name": "truck",
+      "frame_index": 196,
+      "timestamp_s": 6.552,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid16_frame196_time6.55s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid16_frame196_time6.55s_best_full.jpg",
+      "bbox_xyxy": [
+        754,
+        331,
+        887,
+        478
+      ],
+      "bottom_center_xy": [
+        820,
+        478
+      ],
+      "sharpness": 1638.789,
+      "bbox_area": 19551,
+      "quality_score": 7012.452
+    },
+    {
+      "group_id": 12,
+      "track_ids": [
+        55,
+        66
+      ],
+      "class_name": "car",
+      "frame_index": 162,
+      "timestamp_s": 5.416,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid12_frame162_time5.42s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid12_frame162_time5.42s_best_full.jpg",
+      "bbox_xyxy": [
+        533,
+        323,
+        665,
+        496
+      ],
+      "bottom_center_xy": [
+        599,
+        496
+      ],
+      "sharpness": 1188.663,
+      "bbox_area": 22836,
+      "quality_score": 7682.864
+    },
+    {
+      "group_id": 19,
+      "track_ids": [
+        83,
+        92
+      ],
+      "class_name": "car",
+      "frame_index": 221,
+      "timestamp_s": 7.388,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid19_frame221_time7.39s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid19_frame221_time7.39s_best_full.jpg",
+      "bbox_xyxy": [
+        763,
+        328,
+        904,
+        485
+      ],
+      "bottom_center_xy": [
+        833,
+        485
+      ],
+      "sharpness": 1246.6,
+      "bbox_area": 22137,
+      "quality_score": 7513.72
+    },
+    {
+      "group_id": 15,
+      "track_ids": [
+        77
+      ],
+      "class_name": "car",
+      "frame_index": 196,
+      "timestamp_s": 6.552,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid15_frame196_time6.55s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid15_frame196_time6.55s_best_full.jpg",
+      "bbox_xyxy": [
+        755,
+        331,
+        885,
+        477
+      ],
+      "bottom_center_xy": [
+        820,
+        477
+      ],
+      "sharpness": 1661.917,
+      "bbox_area": 18980,
+      "quality_score": 6857.342
+    },
+    {
+      "group_id": 17,
+      "track_ids": [
+        88,
+        113
+      ],
+      "class_name": "truck",
+      "frame_index": 217,
+      "timestamp_s": 7.254,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid17_frame217_time7.25s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid17_frame217_time7.25s_best_full.jpg",
+      "bbox_xyxy": [
+        465,
+        235,
+        666,
+        504
+      ],
+      "bottom_center_xy": [
+        565,
+        504
+      ],
+      "sharpness": 1191.032,
+      "bbox_area": 54069,
+      "quality_score": 17054.423
+    },
+    {
+      "group_id": 21,
+      "track_ids": [
+        104,
+        117
+      ],
+      "class_name": "truck",
+      "frame_index": 244,
+      "timestamp_s": 8.157,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid21_frame244_time8.16s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid21_frame244_time8.16s_best_full.jpg",
+      "bbox_xyxy": [
+        653,
+        172,
+        835,
+        432
+      ],
+      "bottom_center_xy": [
+        744,
+        432
+      ],
+      "sharpness": 885.149,
+      "bbox_area": 47320,
+      "quality_score": 14815.604
+    },
+    {
+      "group_id": 18,
+      "track_ids": [
+        88
+      ],
+      "class_name": "bus",
+      "frame_index": 221,
+      "timestamp_s": 7.388,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid18_frame221_time7.39s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid18_frame221_time7.39s_best_full.jpg",
+      "bbox_xyxy": [
+        497,
+        208,
+        662,
+        432
+      ],
+      "bottom_center_xy": [
+        579,
+        432
+      ],
+      "sharpness": 1160.561,
+      "bbox_area": 36960,
+      "quality_score": 11900.393
+    },
+    {
+      "group_id": 23,
+      "track_ids": [
+        117
+      ],
+      "class_name": "truck",
+      "frame_index": 273,
+      "timestamp_s": 9.126,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid23_frame273_time9.13s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid23_frame273_time9.13s_best_full.jpg",
+      "bbox_xyxy": [
+        675,
+        88,
+        749,
+        201
+      ],
+      "bottom_center_xy": [
+        712,
+        201
+      ],
+      "sharpness": 2268.63,
+      "bbox_area": 8362,
+      "quality_score": 4096.641
+    },
+    {
+      "group_id": 20,
+      "track_ids": [
+        104,
+        117
+      ],
+      "class_name": "bus",
+      "frame_index": 241,
+      "timestamp_s": 8.056,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid20_frame241_time8.06s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid20_frame241_time8.06s_best_full.jpg",
+      "bbox_xyxy": [
+        639,
+        188,
+        860,
+        490
+      ],
+      "bottom_center_xy": [
+        749,
+        490
+      ],
+      "sharpness": 721.946,
+      "bbox_area": 66742,
+      "quality_score": 20527.962
+    },
+    {
+      "group_id": 24,
+      "track_ids": [
+        152
+      ],
+      "class_name": "bus",
+      "frame_index": 302,
+      "timestamp_s": 10.096,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid24_frame302_time10.10s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid24_frame302_time10.10s_best_full.jpg",
+      "bbox_xyxy": [
+        527,
+        323,
+        664,
+        499
+      ],
+      "bottom_center_xy": [
+        595,
+        499
+      ],
+      "sharpness": 1527.742,
+      "bbox_area": 24112,
+      "quality_score": 8303.019
+    },
+    {
+      "group_id": 22,
+      "track_ids": [
+        131
+      ],
+      "class_name": "car",
+      "frame_index": 271,
+      "timestamp_s": 9.059,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid22_frame271_time9.06s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid22_frame271_time9.06s_best_full.jpg",
+      "bbox_xyxy": [
+        747,
+        339,
+        863,
+        476
+      ],
+      "bottom_center_xy": [
+        805,
+        476
+      ],
+      "sharpness": 1890.647,
+      "bbox_area": 15892,
+      "quality_score": 6091.053
+    },
+    {
+      "group_id": 26,
+      "track_ids": [
+        152
+      ],
+      "class_name": "truck",
+      "frame_index": 316,
+      "timestamp_s": 10.564,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid26_frame316_time10.56s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid26_frame316_time10.56s_best_full.jpg",
+      "bbox_xyxy": [
+        581,
+        205,
+        669,
+        309
+      ],
+      "bottom_center_xy": [
+        625,
+        309
+      ],
+      "sharpness": 2461.11,
+      "bbox_area": 9152,
+      "quality_score": 4468.377
+    },
+    {
+      "group_id": 25,
+      "track_ids": [
+        152
+      ],
+      "class_name": "car",
+      "frame_index": 306,
+      "timestamp_s": 10.229,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid25_frame306_time10.23s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid25_frame306_time10.23s_best_full.jpg",
+      "bbox_xyxy": [
+        551,
+        283,
+        662,
+        423
+      ],
+      "bottom_center_xy": [
+        606,
+        423
+      ],
+      "sharpness": 2060.586,
+      "bbox_area": 15540,
+      "quality_score": 6104.41
+    },
+    {
+      "group_id": 28,
+      "track_ids": [
+        181,
+        185,
+        189
+      ],
+      "class_name": "truck",
+      "frame_index": 356,
+      "timestamp_s": 11.901,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid28_frame356_time11.90s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid28_frame356_time11.90s_best_full.jpg",
+      "bbox_xyxy": [
+        613,
+        336,
+        743,
+        492
+      ],
+      "bottom_center_xy": [
+        678,
+        492
+      ],
+      "sharpness": 1745.836,
+      "bbox_area": 20280,
+      "quality_score": 7306.085
+    },
+    {
+      "group_id": 27,
+      "track_ids": [
+        167
+      ],
+      "class_name": "car",
+      "frame_index": 342,
+      "timestamp_s": 11.433,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid27_frame342_time11.43s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid27_frame342_time11.43s_best_full.jpg",
+      "bbox_xyxy": [
+        723,
+        335,
+        880,
+        473
+      ],
+      "bottom_center_xy": [
+        801,
+        473
+      ],
+      "sharpness": 1220.117,
+      "bbox_area": 21666,
+      "quality_score": 7353.882
+    },
+    {
+      "group_id": 29,
+      "track_ids": [
+        181,
+        185
+      ],
+      "class_name": "car",
+      "frame_index": 356,
+      "timestamp_s": 11.901,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid29_frame356_time11.90s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid29_frame356_time11.90s_best_full.jpg",
+      "bbox_xyxy": [
+        614,
+        340,
+        742,
+        499
+      ],
+      "bottom_center_xy": [
+        678,
+        499
+      ],
+      "sharpness": 1766.32,
+      "bbox_area": 20352,
+      "quality_score": 7342.024
+    },
+    {
+      "group_id": 30,
+      "track_ids": [
+        191
+      ],
+      "class_name": "bus",
+      "frame_index": 396,
+      "timestamp_s": 13.238,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid30_frame396_time13.24s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid30_frame396_time13.24s_best_full.jpg",
+      "bbox_xyxy": [
+        512,
+        233,
+        689,
+        493
+      ],
+      "bottom_center_xy": [
+        600,
+        493
+      ],
+      "sharpness": 1827.475,
+      "bbox_area": 46020,
+      "quality_score": 15085.232
+    },
+    {
+      "group_id": 33,
+      "track_ids": [
+        222
+      ],
+      "class_name": "bus",
+      "frame_index": 468,
+      "timestamp_s": 15.645,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid33_frame468_time15.64s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid33_frame468_time15.64s_best_full.jpg",
+      "bbox_xyxy": [
+        564,
+        323,
+        670,
+        467
+      ],
+      "bottom_center_xy": [
+        617,
+        467
+      ],
+      "sharpness": 1926.864,
+      "bbox_area": 15264,
+      "quality_score": 5928.004
+    },
+    {
+      "group_id": 34,
+      "track_ids": [
+        222
+      ],
+      "class_name": "truck",
+      "frame_index": 472,
+      "timestamp_s": 15.779,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid34_frame472_time15.78s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid34_frame472_time15.78s_best_full.jpg",
+      "bbox_xyxy": [
+        581,
+        284,
+        670,
+        397
+      ],
+      "bottom_center_xy": [
+        625,
+        397
+      ],
+      "sharpness": 1788.908,
+      "bbox_area": 10057,
+      "quality_score": 4269.336
+    },
+    {
+      "group_id": 36,
+      "track_ids": [
+        239,
+        243
+      ],
+      "class_name": "truck",
+      "frame_index": 498,
+      "timestamp_s": 16.648,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid36_frame498_time16.65s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid36_frame498_time16.65s_best_full.jpg",
+      "bbox_xyxy": [
+        504,
+        334,
+        638,
+        496
+      ],
+      "bottom_center_xy": [
+        571,
+        496
+      ],
+      "sharpness": 1600.108,
+      "bbox_area": 21708,
+      "quality_score": 7632.476
+    },
+    {
+      "group_id": 32,
+      "track_ids": [
+        222
+      ],
+      "class_name": "car",
+      "frame_index": 467,
+      "timestamp_s": 15.611,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid32_frame467_time15.61s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid32_frame467_time15.61s_best_full.jpg",
+      "bbox_xyxy": [
+        558,
+        335,
+        670,
+        489
+      ],
+      "bottom_center_xy": [
+        614,
+        489
+      ],
+      "sharpness": 1624.488,
+      "bbox_area": 17248,
+      "quality_score": 6311.541
+    },
+    {
+      "group_id": 31,
+      "track_ids": [
+        220
+      ],
+      "class_name": "bus",
+      "frame_index": 467,
+      "timestamp_s": 15.611,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid31_frame467_time15.61s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid31_frame467_time15.61s_best_full.jpg",
+      "bbox_xyxy": [
+        745,
+        273,
+        898,
+        472
+      ],
+      "bottom_center_xy": [
+        821,
+        472
+      ],
+      "sharpness": 1462.967,
+      "bbox_area": 30447,
+      "quality_score": 10158.177
+    },
+    {
+      "group_id": 38,
+      "track_ids": [
+        244,
+        252
+      ],
+      "class_name": "truck",
+      "frame_index": 512,
+      "timestamp_s": 17.116,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid38_frame512_time17.12s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid38_frame512_time17.12s_best_full.jpg",
+      "bbox_xyxy": [
+        696,
+        165,
+        900,
+        399
+      ],
+      "bottom_center_xy": [
+        798,
+        399
+      ],
+      "sharpness": 870.791,
+      "bbox_area": 47736,
+      "quality_score": 14930.353
+    },
+    {
+      "group_id": 39,
+      "track_ids": [
+        239,
+        255,
+        263
+      ],
+      "class_name": "truck",
+      "frame_index": 528,
+      "timestamp_s": 17.651,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid39_frame528_time17.65s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid39_frame528_time17.65s_best_full.jpg",
+      "bbox_xyxy": [
+        549,
+        207,
+        688,
+        383
+      ],
+      "bottom_center_xy": [
+        618,
+        383
+      ],
+      "sharpness": 1662.036,
+      "bbox_area": 24464,
+      "quality_score": 8502.625
+    },
+    {
+      "group_id": 35,
+      "track_ids": [
+        239
+      ],
+      "class_name": "car",
+      "frame_index": 498,
+      "timestamp_s": 16.648,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid35_frame498_time16.65s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid35_frame498_time16.65s_best_full.jpg",
+      "bbox_xyxy": [
+        501,
+        332,
+        644,
+        492
+      ],
+      "bottom_center_xy": [
+        572,
+        492
+      ],
+      "sharpness": 1577.618,
+      "bbox_area": 22880,
+      "quality_score": 7968.333
+    },
+    {
+      "group_id": 40,
+      "track_ids": [
+        255,
+        263
+      ],
+      "class_name": "bus",
+      "frame_index": 522,
+      "timestamp_s": 17.45,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid40_frame522_time17.45s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid40_frame522_time17.45s_best_full.jpg",
+      "bbox_xyxy": [
+        503,
+        268,
+        706,
+        505
+      ],
+      "bottom_center_xy": [
+        604,
+        505
+      ],
+      "sharpness": 955.013,
+      "bbox_area": 48111,
+      "quality_score": 15101.809
+    },
+    {
+      "group_id": 37,
+      "track_ids": [
+        244,
+        252
+      ],
+      "class_name": "bus",
+      "frame_index": 508,
+      "timestamp_s": 16.982,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid37_frame508_time16.98s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid37_frame508_time16.98s_best_full.jpg",
+      "bbox_xyxy": [
+        680,
+        196,
+        949,
+        484
+      ],
+      "bottom_center_xy": [
+        814,
+        484
+      ],
+      "sharpness": 624.997,
+      "bbox_area": 77472,
+      "quality_score": 23679.098
+    },
+    {
+      "group_id": 42,
+      "track_ids": [
+        295,
+        298
+      ],
+      "class_name": "bus",
+      "frame_index": 615,
+      "timestamp_s": 20.559,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid42_frame615_time20.56s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid42_frame615_time20.56s_best_full.jpg",
+      "bbox_xyxy": [
+        751,
+        240,
+        928,
+        464
+      ],
+      "bottom_center_xy": [
+        839,
+        464
+      ],
+      "sharpness": 535.608,
+      "bbox_area": 39648,
+      "quality_score": 12269.325
+    },
+    {
+      "group_id": 44,
+      "track_ids": [
+        298
+      ],
+      "class_name": "car",
+      "frame_index": 625,
+      "timestamp_s": 20.893,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid44_frame625_time20.89s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid44_frame625_time20.89s_best_full.jpg",
+      "bbox_xyxy": [
+        728,
+        145,
+        838,
+        282
+      ],
+      "bottom_center_xy": [
+        783,
+        282
+      ],
+      "sharpness": 1298.7,
+      "bbox_area": 15070,
+      "quality_score": 5430.09
+    },
+    {
+      "group_id": 41,
+      "track_ids": [
+        295,
+        298
+      ],
+      "class_name": "truck",
+      "frame_index": 615,
+      "timestamp_s": 20.559,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid41_frame615_time20.56s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid41_frame615_time20.56s_best_full.jpg",
+      "bbox_xyxy": [
+        751,
+        237,
+        922,
+        456
+      ],
+      "bottom_center_xy": [
+        836,
+        456
+      ],
+      "sharpness": 567.604,
+      "bbox_area": 37449,
+      "quality_score": 11632.023
+    },
+    {
+      "group_id": 43,
+      "track_ids": [
+        297
+      ],
+      "class_name": "truck",
+      "frame_index": 624,
+      "timestamp_s": 20.86,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid43_frame624_time20.86s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid43_frame624_time20.86s_best_full.jpg",
+      "bbox_xyxy": [
+        444,
+        67,
+        738,
+        493
+      ],
+      "bottom_center_xy": [
+        591,
+        493
+      ],
+      "sharpness": 1120.296,
+      "bbox_area": 125244,
+      "quality_score": 38357.407
+    },
+    {
+      "group_id": 46,
+      "track_ids": [
+        309
+      ],
+      "class_name": "truck",
+      "frame_index": 685,
+      "timestamp_s": 22.899,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid46_frame685_time22.90s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid46_frame685_time22.90s_best_full.jpg",
+      "bbox_xyxy": [
+        749,
+        217,
+        852,
+        324
+      ],
+      "bottom_center_xy": [
+        800,
+        324
+      ],
+      "sharpness": 1940.561,
+      "bbox_area": 11021,
+      "quality_score": 4664.693
+    },
+    {
+      "group_id": 47,
+      "track_ids": [
+        309
+      ],
+      "class_name": "truck",
+      "frame_index": 698,
+      "timestamp_s": 23.334,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid47_frame698_time23.33s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid47_frame698_time23.33s_best_full.jpg",
+      "bbox_xyxy": [
+        727,
+        130,
+        799,
+        202
+      ],
+      "bottom_center_xy": [
+        763,
+        202
+      ],
+      "sharpness": 1828.924,
+      "bbox_area": 5184,
+      "quality_score": 2835.447
+    },
+    {
+      "group_id": 45,
+      "track_ids": [
+        309
+      ],
+      "class_name": "car",
+      "frame_index": 677,
+      "timestamp_s": 22.632,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid45_frame677_time22.63s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid45_frame677_time22.63s_best_full.jpg",
+      "bbox_xyxy": [
+        771,
+        318,
+        922,
+        484
+      ],
+      "bottom_center_xy": [
+        846,
+        484
+      ],
+      "sharpness": 1419.138,
+      "bbox_area": 25066,
+      "quality_score": 8513.197
+    },
+    {
+      "group_id": 49,
+      "track_ids": [
+        326,
+        328
+      ],
+      "class_name": "bus",
+      "frame_index": 714,
+      "timestamp_s": 23.868,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid49_frame714_time23.87s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid49_frame714_time23.87s_best_full.jpg",
+      "bbox_xyxy": [
+        499,
+        53,
+        684,
+        419
+      ],
+      "bottom_center_xy": [
+        591,
+        419
+      ],
+      "sharpness": 1616.051,
+      "bbox_area": 67710,
+      "quality_score": 21444.236
+    },
+    {
+      "group_id": 48,
+      "track_ids": [
+        326,
+        328
+      ],
+      "class_name": "truck",
+      "frame_index": 710,
+      "timestamp_s": 23.735,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid48_frame710_time23.73s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid48_frame710_time23.73s_best_full.jpg",
+      "bbox_xyxy": [
+        457,
+        65,
+        680,
+        509
+      ],
+      "bottom_center_xy": [
+        568,
+        509
+      ],
+      "sharpness": 1400.068,
+      "bbox_area": 99012,
+      "quality_score": 30683.648
+    },
+    {
+      "group_id": 51,
+      "track_ids": [
+        343,
+        347
+      ],
+      "class_name": "truck",
+      "frame_index": 785,
+      "timestamp_s": 26.242,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid51_frame785_time26.24s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid51_frame785_time26.24s_best_full.jpg",
+      "bbox_xyxy": [
+        738,
+        264,
+        849,
+        373
+      ],
+      "bottom_center_xy": [
+        793,
+        373
+      ],
+      "sharpness": 2033.039,
+      "bbox_area": 12099,
+      "quality_score": 5052.827
+    },
+    {
+      "group_id": 50,
+      "track_ids": [
+        343
+      ],
+      "class_name": "car",
+      "frame_index": 780,
+      "timestamp_s": 26.075,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid50_frame780_time26.07s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid50_frame780_time26.07s_best_full.jpg",
+      "bbox_xyxy": [
+        750,
+        336,
+        885,
+        484
+      ],
+      "bottom_center_xy": [
+        817,
+        484
+      ],
+      "sharpness": 1451.341,
+      "bbox_area": 19980,
+      "quality_score": 7009.939
+    },
+    {
+      "group_id": 52,
+      "track_ids": [
+        386,
+        390
+      ],
+      "class_name": "truck",
+      "frame_index": 943,
+      "timestamp_s": 31.524,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid52_frame943_time31.52s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid52_frame943_time31.52s_best_full.jpg",
+      "bbox_xyxy": [
+        744,
+        317,
+        879,
+        464
+      ],
+      "bottom_center_xy": [
+        811,
+        464
+      ],
+      "sharpness": 1755.805,
+      "bbox_area": 19845,
+      "quality_score": 7182.564
+    },
+    {
+      "group_id": 54,
+      "track_ids": [
+        390
+      ],
+      "class_name": "truck",
+      "frame_index": 964,
+      "timestamp_s": 32.226,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid54_frame964_time32.23s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid54_frame964_time32.23s_best_full.jpg",
+      "bbox_xyxy": [
+        720,
+        130,
+        783,
+        197
+      ],
+      "bottom_center_xy": [
+        751,
+        197
+      ],
+      "sharpness": 2221.01,
+      "bbox_area": 4221,
+      "quality_score": 2821.007
+    },
+    {
+      "group_id": 53,
+      "track_ids": [
+        386,
+        390
+      ],
+      "class_name": "car",
+      "frame_index": 943,
+      "timestamp_s": 31.524,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid53_frame943_time31.52s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid53_frame943_time31.52s_best_full.jpg",
+      "bbox_xyxy": [
+        750,
+        313,
+        871,
+        457
+      ],
+      "bottom_center_xy": [
+        810,
+        457
+      ],
+      "sharpness": 1847.603,
+      "bbox_area": 17424,
+      "quality_score": 6520.522
+    },
+    {
+      "group_id": 56,
+      "track_ids": [
+        406,
+        411
+      ],
+      "class_name": "truck",
+      "frame_index": 1001,
+      "timestamp_s": 33.463,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid56_frame1001_time33.46s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid56_frame1001_time33.46s_best_full.jpg",
+      "bbox_xyxy": [
+        527,
+        225,
+        697,
+        490
+      ],
+      "bottom_center_xy": [
+        612,
+        490
+      ],
+      "sharpness": 1026.868,
+      "bbox_area": 45050,
+      "quality_score": 14233.808
+    },
+    {
+      "group_id": 57,
+      "track_ids": [
+        406,
+        418
+      ],
+      "class_name": "truck",
+      "frame_index": 1030,
+      "timestamp_s": 34.432,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid57_frame1030_time34.43s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid57_frame1030_time34.43s_best_full.jpg",
+      "bbox_xyxy": [
+        616,
+        78,
+        694,
+        194
+      ],
+      "bottom_center_xy": [
+        655,
+        194
+      ],
+      "sharpness": 2190.97,
+      "bbox_area": 9048,
+      "quality_score": 4248.079
+    },
+    {
+      "group_id": 55,
+      "track_ids": [
+        406,
+        411
+      ],
+      "class_name": "bus",
+      "frame_index": 1001,
+      "timestamp_s": 33.463,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid55_frame1001_time33.46s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid55_frame1001_time33.46s_best_full.jpg",
+      "bbox_xyxy": [
+        534,
+        224,
+        693,
+        487
+      ],
+      "bottom_center_xy": [
+        613,
+        487
+      ],
+      "sharpness": 1070.962,
+      "bbox_area": 41817,
+      "quality_score": 13294.774
+    },
+    {
+      "group_id": 59,
+      "track_ids": [
+        419,
+        426
+      ],
+      "class_name": "truck",
+      "frame_index": 1040,
+      "timestamp_s": 34.766,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid59_frame1040_time34.77s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid59_frame1040_time34.77s_best_full.jpg",
+      "bbox_xyxy": [
+        694,
+        235,
+        938,
+        436
+      ],
+      "bottom_center_xy": [
+        816,
+        436
+      ],
+      "sharpness": 754.834,
+      "bbox_area": 49044,
+      "quality_score": 15241.584
+    },
+    {
+      "group_id": 60,
+      "track_ids": [
+        426
+      ],
+      "class_name": "truck",
+      "frame_index": 1060,
+      "timestamp_s": 35.435,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid60_frame1060_time35.43s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid60_frame1060_time35.43s_best_full.jpg",
+      "bbox_xyxy": [
+        727,
+        97,
+        794,
+        184
+      ],
+      "bottom_center_xy": [
+        760,
+        184
+      ],
+      "sharpness": 2237.041,
+      "bbox_area": 5829,
+      "quality_score": 3314.629
+    },
+    {
+      "group_id": 61,
+      "track_ids": [
+        426
+      ],
+      "class_name": "car",
+      "frame_index": 1061,
+      "timestamp_s": 35.468,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid61_frame1061_time35.47s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid61_frame1061_time35.47s_best_full.jpg",
+      "bbox_xyxy": [
+        726,
+        92,
+        791,
+        177
+      ],
+      "bottom_center_xy": [
+        758,
+        177
+      ],
+      "sharpness": 2331.265,
+      "bbox_area": 5525,
+      "quality_score": 3289.385
+    },
+    {
+      "group_id": 58,
+      "track_ids": [
+        419,
+        426
+      ],
+      "class_name": "bus",
+      "frame_index": 1039,
+      "timestamp_s": 34.733,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid58_frame1039_time34.73s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid58_frame1039_time34.73s_best_full.jpg",
+      "bbox_xyxy": [
+        691,
+        249,
+        959,
+        464
+      ],
+      "bottom_center_xy": [
+        825,
+        464
+      ],
+      "sharpness": 701.319,
+      "bbox_area": 57620,
+      "quality_score": 17776.923
+    },
+    {
+      "group_id": 62,
+      "track_ids": [
+        454
+      ],
+      "class_name": "truck",
+      "frame_index": 1110,
+      "timestamp_s": 37.106,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid62_frame1110_time37.11s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid62_frame1110_time37.11s_best_full.jpg",
+      "bbox_xyxy": [
+        740,
+        169,
+        982,
+        461
+      ],
+      "bottom_center_xy": [
+        861,
+        461
+      ],
+      "sharpness": 1184.085,
+      "bbox_area": 70664,
+      "quality_score": 22028.059
+    },
+    {
+      "group_id": 63,
+      "track_ids": [
+        462,
+        465
+      ],
+      "class_name": "truck",
+      "frame_index": 1139,
+      "timestamp_s": 38.076,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid63_frame1139_time38.08s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid63_frame1139_time38.08s_best_full.jpg",
+      "bbox_xyxy": [
+        523,
+        250,
+        669,
+        490
+      ],
+      "bottom_center_xy": [
+        596,
+        490
+      ],
+      "sharpness": 1048.708,
+      "bbox_area": 35040,
+      "quality_score": 11246.096
+    },
+    {
+      "group_id": 64,
+      "track_ids": [
+        462,
+        465
+      ],
+      "class_name": "bus",
+      "frame_index": 1140,
+      "timestamp_s": 38.109,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid64_frame1140_time38.11s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid64_frame1140_time38.11s_best_full.jpg",
+      "bbox_xyxy": [
+        524,
+        241,
+        674,
+        472
+      ],
+      "bottom_center_xy": [
+        599,
+        472
+      ],
+      "sharpness": 1005.307,
+      "bbox_area": 34650,
+      "quality_score": 11098.715
+    },
+    {
+      "group_id": 66,
+      "track_ids": [
+        462
+      ],
+      "class_name": "truck",
+      "frame_index": 1171,
+      "timestamp_s": 39.146,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid66_frame1171_time39.15s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid66_frame1171_time39.15s_best_full.jpg",
+      "bbox_xyxy": [
+        623,
+        66,
+        681,
+        157
+      ],
+      "bottom_center_xy": [
+        652,
+        157
+      ],
+      "sharpness": 2435.406,
+      "bbox_area": 5278,
+      "quality_score": 3288.184
+    },
+    {
+      "group_id": 65,
+      "track_ids": [
+        475,
+        485
+      ],
+      "class_name": "truck",
+      "frame_index": 1167,
+      "timestamp_s": 39.012,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid65_frame1167_time39.01s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid65_frame1167_time39.01s_best_full.jpg",
+      "bbox_xyxy": [
+        698,
+        257,
+        853,
+        470
+      ],
+      "bottom_center_xy": [
+        775,
+        470
+      ],
+      "sharpness": 887.474,
+      "bbox_area": 33015,
+      "quality_score": 10525.732
+    },
+    {
+      "group_id": 68,
+      "track_ids": [
+        485
+      ],
+      "class_name": "car",
+      "frame_index": 1193,
+      "timestamp_s": 39.881,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid68_frame1193_time39.88s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid68_frame1193_time39.88s_best_full.jpg",
+      "bbox_xyxy": [
+        682,
+        97,
+        752,
+        188
+      ],
+      "bottom_center_xy": [
+        717,
+        188
+      ],
+      "sharpness": 1738.303,
+      "bbox_area": 6370,
+      "quality_score": 3127.812
+    },
+    {
+      "group_id": 69,
+      "track_ids": [
+        485
+      ],
+      "class_name": "truck",
+      "frame_index": 1196,
+      "timestamp_s": 39.981,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid69_frame1196_time39.98s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid69_frame1196_time39.98s_best_full.jpg",
+      "bbox_xyxy": [
+        680,
+        88,
+        747,
+        175
+      ],
+      "bottom_center_xy": [
+        713,
+        175
+      ],
+      "sharpness": 1556.761,
+      "bbox_area": 5829,
+      "quality_score": 2838.433
+    },
+    {
+      "group_id": 67,
+      "track_ids": [
+        475,
+        485
+      ],
+      "class_name": "bus",
+      "frame_index": 1169,
+      "timestamp_s": 39.079,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid67_frame1169_time39.08s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid67_frame1169_time39.08s_best_full.jpg",
+      "bbox_xyxy": [
+        698,
+        237,
+        835,
+        425
+      ],
+      "bottom_center_xy": [
+        766,
+        425
+      ],
+      "sharpness": 1040.797,
+      "bbox_area": 25756,
+      "quality_score": 8455.358
+    },
+    {
+      "group_id": 70,
+      "track_ids": [
+        510
+      ],
+      "class_name": "truck",
+      "frame_index": 1361,
+      "timestamp_s": 45.497,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid70_frame1361_time45.50s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid70_frame1361_time45.50s_best_full.jpg",
+      "bbox_xyxy": [
+        527,
+        225,
+        659,
+        429
+      ],
+      "bottom_center_xy": [
+        593,
+        429
+      ],
+      "sharpness": 1325.753,
+      "bbox_area": 26928,
+      "quality_score": 9006.427
+    },
+    {
+      "group_id": 72,
+      "track_ids": [
+        526,
+        533
+      ],
+      "class_name": "truck",
+      "frame_index": 1397,
+      "timestamp_s": 46.701,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid72_frame1397_time46.70s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid72_frame1397_time46.70s_best_full.jpg",
+      "bbox_xyxy": [
+        519,
+        325,
+        662,
+        481
+      ],
+      "bottom_center_xy": [
+        590,
+        481
+      ],
+      "sharpness": 1573.421,
+      "bbox_area": 22308,
+      "quality_score": 7793.795
+    },
+    {
+      "group_id": 71,
+      "track_ids": [
+        526,
+        533
+      ],
+      "class_name": "car",
+      "frame_index": 1396,
+      "timestamp_s": 46.667,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid71_frame1396_time46.67s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid71_frame1396_time46.67s_best_full.jpg",
+      "bbox_xyxy": [
+        509,
+        339,
+        662,
+        507
+      ],
+      "bottom_center_xy": [
+        585,
+        507
+      ],
+      "sharpness": 1525.149,
+      "bbox_area": 25704,
+      "quality_score": 8778.805
+    },
+    {
+      "group_id": 73,
+      "track_ids": [
+        536,
+        538,
+        542
+      ],
+      "class_name": "truck",
+      "frame_index": 1414,
+      "timestamp_s": 47.269,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid73_frame1414_time47.27s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid73_frame1414_time47.27s_best_full.jpg",
+      "bbox_xyxy": [
+        733,
+        153,
+        965,
+        467
+      ],
+      "bottom_center_xy": [
+        849,
+        467
+      ],
+      "sharpness": 1144.277,
+      "bbox_area": 72848,
+      "quality_score": 22655.394
+    },
+    {
+      "group_id": 74,
+      "track_ids": [
+        536,
+        538,
+        551,
+        552
+      ],
+      "class_name": "bus",
+      "frame_index": 1414,
+      "timestamp_s": 47.269,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid74_frame1414_time47.27s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid74_frame1414_time47.27s_best_full.jpg",
+      "bbox_xyxy": [
+        732,
+        154,
+        969,
+        472
+      ],
+      "bottom_center_xy": [
+        850,
+        472
+      ],
+      "sharpness": 1117.976,
+      "bbox_area": 75366,
+      "quality_score": 23392.383
+    },
+    {
+      "group_id": 75,
+      "track_ids": [
+        560,
+        568
+      ],
+      "class_name": "truck",
+      "frame_index": 1464,
+      "timestamp_s": 48.94,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid75_frame1464_time48.94s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid75_frame1464_time48.94s_best_full.jpg",
+      "bbox_xyxy": [
+        529,
+        335,
+        660,
+        492
+      ],
+      "bottom_center_xy": [
+        594,
+        492
+      ],
+      "sharpness": 1576.271,
+      "bbox_area": 20567,
+      "quality_score": 7273.49
+    },
+    {
+      "group_id": 76,
+      "track_ids": [
+        560,
+        568
+      ],
+      "class_name": "car",
+      "frame_index": 1467,
+      "timestamp_s": 49.041,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid76_frame1467_time49.04s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid76_frame1467_time49.04s_best_full.jpg",
+      "bbox_xyxy": [
+        548,
+        294,
+        660,
+        426
+      ],
+      "bottom_center_xy": [
+        604,
+        426
+      ],
+      "sharpness": 1748.013,
+      "bbox_area": 14784,
+      "quality_score": 5658.809
+    },
+    {
+      "group_id": 78,
+      "track_ids": [
+        594
+      ],
+      "class_name": "bus",
+      "frame_index": 1577,
+      "timestamp_s": 52.718,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid78_frame1577_time52.72s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid78_frame1577_time52.72s_best_full.jpg",
+      "bbox_xyxy": [
+        537,
+        115,
+        685,
+        351
+      ],
+      "bottom_center_xy": [
+        611,
+        351
+      ],
+      "sharpness": 1359.639,
+      "bbox_area": 34928,
+      "quality_score": 11430.147
+    },
+    {
+      "group_id": 79,
+      "track_ids": [
+        590
+      ],
+      "class_name": "truck",
+      "frame_index": 1584,
+      "timestamp_s": 52.952,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid79_frame1584_time52.95s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid79_frame1584_time52.95s_best_full.jpg",
+      "bbox_xyxy": [
+        693,
+        183,
+        989,
+        466
+      ],
+      "bottom_center_xy": [
+        841,
+        466
+      ],
+      "sharpness": 1435.253,
+      "bbox_area": 83768,
+      "quality_score": 26135.077
+    },
+    {
+      "group_id": 77,
+      "track_ids": [
+        593
+      ],
+      "class_name": "truck",
+      "frame_index": 1574,
+      "timestamp_s": 52.618,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid77_frame1574_time52.62s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid77_frame1574_time52.62s_best_full.jpg",
+      "bbox_xyxy": [
+        517,
+        132,
+        683,
+        399
+      ],
+      "bottom_center_xy": [
+        600,
+        399
+      ],
+      "sharpness": 1374.797,
+      "bbox_area": 44322,
+      "quality_score": 14258.958
+    },
+    {
+      "group_id": 82,
+      "track_ids": [
+        601
+      ],
+      "class_name": "truck",
+      "frame_index": 1613,
+      "timestamp_s": 53.921,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid82_frame1613_time53.92s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid82_frame1613_time53.92s_best_full.jpg",
+      "bbox_xyxy": [
+        549,
+        133,
+        711,
+        320
+      ],
+      "bottom_center_xy": [
+        630,
+        320
+      ],
+      "sharpness": 1427.635,
+      "bbox_area": 30294,
+      "quality_score": 10087.545
+    },
+    {
+      "group_id": 80,
+      "track_ids": [
+        590
+      ],
+      "class_name": "bus",
+      "frame_index": 1585,
+      "timestamp_s": 52.985,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid80_frame1585_time52.99s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid80_frame1585_time52.99s_best_full.jpg",
+      "bbox_xyxy": [
+        698,
+        176,
+        974,
+        448
+      ],
+      "bottom_center_xy": [
+        836,
+        448
+      ],
+      "sharpness": 1591.676,
+      "bbox_area": 75072,
+      "quality_score": 23635.773
+    },
+    {
+      "group_id": 81,
+      "track_ids": [
+        601
+      ],
+      "class_name": "bus",
+      "frame_index": 1603,
+      "timestamp_s": 53.587,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid81_frame1603_time53.59s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid81_frame1603_time53.59s_best_full.jpg",
+      "bbox_xyxy": [
+        434,
+        203,
+        779,
+        498
+      ],
+      "bottom_center_xy": [
+        606,
+        498
+      ],
+      "sharpness": 1052.426,
+      "bbox_area": 101775,
+      "quality_score": 31269.198
+    },
+    {
+      "group_id": 83,
+      "track_ids": [
+        601,
+        615
+      ],
+      "class_name": "truck",
+      "frame_index": 1630,
+      "timestamp_s": 54.49,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid83_frame1630_time54.49s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid83_frame1630_time54.49s_best_full.jpg",
+      "bbox_xyxy": [
+        606,
+        71,
+        686,
+        193
+      ],
+      "bottom_center_xy": [
+        646,
+        193
+      ],
+      "sharpness": 3039.707,
+      "bbox_area": 9760,
+      "quality_score": 5055.795
+    },
+    {
+      "group_id": 84,
+      "track_ids": [
+        639
+      ],
+      "class_name": "bus",
+      "frame_index": 1701,
+      "timestamp_s": 56.863,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid84_frame1701_time56.86s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid84_frame1701_time56.86s_best_full.jpg",
+      "bbox_xyxy": [
+        546,
+        346,
+        677,
+        494
+      ],
+      "bottom_center_xy": [
+        611,
+        494
+      ],
+      "sharpness": 1507.228,
+      "bbox_area": 19388,
+      "quality_score": 6871.459
+    },
+    {
+      "group_id": 85,
+      "track_ids": [
+        639
+      ],
+      "class_name": "car",
+      "frame_index": 1703,
+      "timestamp_s": 56.93,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\car_gid85_frame1703_time56.93s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\car_gid85_frame1703_time56.93s_best_full.jpg",
+      "bbox_xyxy": [
+        560,
+        318,
+        675,
+        448
+      ],
+      "bottom_center_xy": [
+        617,
+        448
+      ],
+      "sharpness": 1708.251,
+      "bbox_area": 14950,
+      "quality_score": 5680.775
+    },
+    {
+      "group_id": 86,
+      "track_ids": [
+        647
+      ],
+      "class_name": "truck",
+      "frame_index": 1738,
+      "timestamp_s": 58.1,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\truck_gid86_frame1738_time58.10s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\truck_gid86_frame1738_time58.10s_best_full.jpg",
+      "bbox_xyxy": [
+        532,
+        188,
+        708,
+        482
+      ],
+      "bottom_center_xy": [
+        620,
+        482
+      ],
+      "sharpness": 1173.427,
+      "bbox_area": 51744,
+      "quality_score": 16344.599
+    },
+    {
+      "group_id": 87,
+      "track_ids": [
+        647
+      ],
+      "class_name": "bus",
+      "frame_index": 1740,
+      "timestamp_s": 58.167,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid87_frame1740_time58.17s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid87_frame1740_time58.17s_best_full.jpg",
+      "bbox_xyxy": [
+        546,
+        174,
+        705,
+        441
+      ],
+      "bottom_center_xy": [
+        625,
+        441
+      ],
+      "sharpness": 1191.311,
+      "bbox_area": 42453,
+      "quality_score": 13569.818
+    },
+    {
+      "group_id": 88,
+      "track_ids": [
+        656
+      ],
+      "class_name": "bus",
+      "frame_index": 1770,
+      "timestamp_s": 59.17,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid88_frame1770_time59.17s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid88_frame1770_time59.17s_best_full.jpg",
+      "bbox_xyxy": [
+        695,
+        169,
+        966,
+        483
+      ],
+      "bottom_center_xy": [
+        830,
+        483
+      ],
+      "sharpness": 765.603,
+      "bbox_area": 85094,
+      "quality_score": 26064.122
+    },
+    {
+      "group_id": 89,
+      "track_ids": [
+        676
+      ],
+      "class_name": "bus",
+      "frame_index": 1817,
+      "timestamp_s": 60.741,
+      "crop_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\crops\\bus_gid89_frame1817_time60.74s_best_crop.jpg",
+      "full_frame_path": "D:\\laptrnh_tool\\nhandienxe\\skill_roi_capture\\output_vehicle_roi_capture\\vehicles\\full_frames\\bus_gid89_frame1817_time60.74s_best_full.jpg",
+      "bbox_xyxy": [
+        466,
+        275,
+        696,
+        400
+      ],
+      "bottom_center_xy": [
+        581,
+        400
+      ],
+      "sharpness": 970.919,
+      "bbox_area": 28750,
+      "quality_score": 9304.643
+    }
+  ]
+}

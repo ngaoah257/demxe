@@ -1,0 +1,6 @@
+interface:
+  display_name: Traffic Video Counter
+  short_description: Desktop tool for counting and classifying vehicles in one uploaded
+    video
+policy:
+  allow_implicit_invocation: true
